@@ -1,0 +1,163 @@
+/* seatStyles.css */
+
+body {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.seat {
+    width: 30px;
+    height: 30px;
+    margin: 3px;
+    display: inline-block;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    line-height: 30px;
+}
+
+.seat.taken {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+.seat.selected {
+    background-color: orange;
+}
+
+.seating-area {
+    margin: 20px auto;
+    display: inline-block;
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 12px;
+}
+
+/* 좌석 레이아웃 그리드 스타일 */
+.block-2x2 {
+    display: grid;
+    grid-template-columns: repeat(2, 40px);
+    gap: 10px;
+}
+
+.block-2x4 {
+    display: grid;
+    grid-template-columns: repeat(2, 40px);
+    gap: 10px;
+}
+
+.block-1x4 {
+    display: grid;
+    grid-template-columns: repeat(1, 40px);
+    gap: 10px;
+}
+
+.block-1x8 {
+    display: grid;
+    grid-template-columns: repeat(1, 40px);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.block-1x2 {
+    display: grid;
+    grid-template-columns: repeat(1, 40px);
+    gap: 10px;
+}
+
+.a-layout {
+    display: flex;
+    gap: 60px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.left-blocksa {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 93px;
+}
+
+.right-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.left-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* 팝업 창 스타일 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#day-buttons button {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    background-color: #f4f4f4;
+    cursor: pointer;
+}
+
+#day-buttons button.day-selected {
+    background-color: orange;
+    color: white;
+    border-color: orange;
+    font-weight: bold;
+}
+
+#modalConfirmBtn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

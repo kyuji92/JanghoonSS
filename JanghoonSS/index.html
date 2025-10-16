@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>자율학습 좌석 신청</title>
+    <link rel="stylesheet" href="seatStyles.css">
+</head>
+<body>
+    <h1>자율학습 좌석 신청</h1>
+
+    <div class="controls">
+        <button onclick="changeZone('A')">A구역</button>
+        <button onclick="changeZone('B')">B구역</button>
+        <button onclick="changeZone('C')">C구역</button>
+        <button onclick="changeZone('D')">D구역</button>
+    </div>
+
+    <h2 id="zone-title">A구역</h2>
+    <div id="seating" class="seating-area">
+        </div>
+    
+    <div id="daySelectionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2><span id="modalSeatId">A1</span> 좌석 신청 요일 선택</h2>
+            <div id="day-buttons">
+                <button data-day="월" class="day-btn">월요일</button>
+                <button data-day="화" class="day-btn">화요일</button>
+                <button data-day="수" class="day-btn">수요일</button>
+                <button data-day="목" class="day-btn">목요일</button>
+                <button data-day="금" class="day-btn">금요일</button>
+            </div>
+            <p id="selection-status">선택된 요일: 없음</p>
+            <button id="modalConfirmBtn">선택 확정</button>
+        </div>
+    </div>
+    <script src="seatMap.js"></script>
+</body>
+</html>
